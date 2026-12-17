@@ -1,0 +1,125 @@
+name: DéjàDeploy PR Risk Review
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: dejadeploy-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  dejadeploy-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Compute PR diff and analyze with DéjàDeploy
+        env:
+          DEJADEPLOY_PUBLIC_URL: ${{ secrets.DEJADEPLOY_PUBLIC_URL }}
+          DEJADEPLOY_WEBHOOK_TOKEN: ${{ secrets.DEJADEPLOY_WEBHOOK_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          git fetch origin "$BASE_REF" --depth=1
+          git diff "origin/${BASE_REF}...HEAD" > pr_diff.patch
+
+          python3 - << 'EOF'
+          import json, os, urllib.request
+
+          with open("pr_diff.patch", "r", encoding="utf-8", errors="replace") as f:
+              diff_text = f.read()
+
+          payload = {
+              "pr_number": int(os.environ["PR_NUMBER"]),
+              "title": os.environ["PR_TITLE"],
+              "author": os.environ["PR_AUTHOR"],
+              "base_branch": os.environ["BASE_REF"],
+              "unified_diff": diff_text,
+              "memory_enabled": True,
+          }
+
+          url = os.environ["DEJADEPLOY_PUBLIC_URL"].rstrip("/") + "/analyze"
+          req = urllib.request.Request(
+              url,
+              data=json.dumps(payload).encode("utf-8"),
+              headers={
+                  "Content-Type": "application/json",
+                  "X-DejaDeploy-Token": os.environ["DEJADEPLOY_WEBHOOK_TOKEN"],
+              },
+              method="POST",
+          )
+          with urllib.request.urlopen(req, timeout=60) as resp:
+              report = json.loads(resp.read().decode("utf-8"))
+
+          badge = {
+              "LOW": "🟢 LOW",
+              "MEDIUM": "🟡 MEDIUM",
+              "HIGH": "🟠 HIGH",
+              "CRITICAL": "🔴 CRITICAL",
+          }.get(report["risk_level"], report["risk_level"])
+
+          lines = [
+              "<!-- dejadeploy-review-comment -->",
+              f"## 🧠 DéjàDeploy Risk Review — {badge} ({report['risk_score']}/100)",
+              "",
+              report["summary"],
+              "",
+          ]
+          if report.get("warnings"):
+              lines.append("### ⚠️ Warnings")
+              for w in report["warnings"]:
+                  lines.append(f"- **[{w['severity'].upper()}] {w['title']}**: {w['detail']}")
+                  if w.get("suggested_fix"):
+                      lines.append(f"  - 💡 **Suggested fix:** {w['suggested_fix']}")
+              lines.append("")
+
+          if report.get("similar_incidents"):
+              lines.append(f"**Similar Past Incidents:** {', '.join(f'`{i}`' for i in report['similar_incidents'])}")
+          if report.get("suggested_reviewers"):
+              lines.append(f"**Suggested Reviewers:** {', '.join(f'@{r}' for r in report['suggested_reviewers'])}")
+          if report.get("deploy_window_advice"):
+              lines.append(f"**Deploy Window Advice:** {report['deploy_window_advice']}")
+
+          with open("dejadeploy_comment.md", "w", encoding="utf-8") as out:
+              out.write("\n".join(lines))
+          EOF
+
+      - name: Post or update DéjàDeploy PR comment
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const body = fs.readFileSync('dejadeploy_comment.md', 'utf8');
+            const marker = '<!-- dejadeploy-review-comment -->';
+            const { data: comments } = await github.rest.issues.listComments({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+            });
+            const existing = comments.find((c) => c.body && c.body.includes(marker));
+            if (existing) {
+              await github.rest.issues.updateComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                comment_id: existing.id,
+                body,
+              });
+            } else {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: context.issue.number,
+                body,
+              });
+            }

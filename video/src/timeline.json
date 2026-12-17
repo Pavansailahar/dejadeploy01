@@ -1,0 +1,174 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "title",
+   "from": 0,
+   "len": 171,
+   "lines": [
+    {
+     "id": "t1",
+     "start": 22,
+     "dur": 125,
+     "text": "Every outage teaches your team a lesson — and then they forget it.",
+     "caption": false
+    }
+   ]
+  },
+  {
+   "id": "pr",
+   "from": 171,
+   "len": 446,
+   "lines": [
+    {
+     "id": "p1",
+     "start": 12,
+     "dur": 195,
+     "text": "Friday, 6:30 PM IST. A developer opens PR #412 on `payments-service`.",
+     "caption": true
+    },
+    {
+     "id": "p2",
+     "start": 215,
+     "dur": 114,
+     "text": "It raises `DB_POOL_MAX` from 120 to 200.",
+     "caption": true
+    },
+    {
+     "id": "p3",
+     "start": 337,
+     "dur": 85,
+     "text": "First, DéjàDeploy reviews it with Memory OFF.",
+     "caption": true
+    }
+   ]
+  },
+  {
+   "id": "off",
+   "from": 617,
+   "len": 306,
+   "lines": [
+    {
+     "id": "o1",
+     "start": 10,
+     "dur": 88,
+     "text": "Without memory, it rates the change LOW risk.",
+     "caption": true
+    },
+    {
+     "id": "o2",
+     "start": 106,
+     "dur": 176,
+     "text": "The advice is generic: add unit tests. No past incidents, no reviewer.",
+     "caption": true
+    }
+   ]
+  },
+  {
+   "id": "replay",
+   "from": 923,
+   "len": 337,
+   "lines": [
+    {
+     "id": "r1",
+     "start": 6,
+     "dur": 44,
+     "text": "Now, turn Memory ON.",
+     "caption": true
+    },
+    {
+     "id": "r2",
+     "start": 58,
+     "dur": 255,
+     "text": "Then replay six months of PayKaro history into Hindsight memory: 300 commits, 180 deploys and 25 incidents.",
+     "caption": true
+    }
+   ]
+  },
+  {
+   "id": "on",
+   "from": 1260,
+   "len": 679,
+   "lines": [
+    {
+     "id": "n1",
+     "start": 8,
+     "dur": 93,
+     "text": "Same PR, Memory ON: now it’s HIGH risk.",
+     "caption": true
+    },
+    {
+     "id": "n2",
+     "start": 109,
+     "dur": 241,
+     "text": "It matches INC-2041 and INC-1987: two past UPI outages caused by the same change.",
+     "caption": true
+    },
+    {
+     "id": "n3",
+     "start": 358,
+     "dur": 95,
+     "text": "The fix: also raise PgBouncer `max_client_conn`.",
+     "caption": true
+    },
+    {
+     "id": "n4",
+     "start": 461,
+     "dur": 109,
+     "text": "Suggested reviewer: @ravi.k, who resolved both outages.",
+     "caption": true
+    },
+    {
+     "id": "n5",
+     "start": 578,
+     "dur": 77,
+     "text": "And it warns: avoid a Friday evening deploy.",
+     "caption": true
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "from": 1939,
+   "len": 240,
+   "lines": [
+    {
+     "id": "w1",
+     "start": 14,
+     "dur": 92,
+     "text": "Click “Why?” to see the evidence behind the warning.",
+     "caption": true
+    },
+    {
+     "id": "w2",
+     "start": 114,
+     "dur": 76,
+     "text": "Every cited incident must come from recalled memory.",
+     "caption": true
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "from": 2179,
+   "len": 240,
+   "lines": [
+    {
+     "id": "e1",
+     "start": 22,
+     "dur": 78,
+     "text": "DéjàDeploy helps teams avoid repeating outages.",
+     "caption": false
+    },
+    {
+     "id": "e2",
+     "start": 108,
+     "dur": 65,
+     "text": "Your team never ships the same outage twice.",
+     "caption": false
+    }
+   ]
+  }
+ ],
+ "total": 2419
+}

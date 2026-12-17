@@ -1,0 +1,87 @@
+[
+  {
+    "handle": "ravi.k",
+    "name": "Ravi Kulkarni",
+    "role": "Staff SRE",
+    "services": [
+      "payments-service",
+      "ledger-service"
+    ]
+  },
+  {
+    "handle": "ananya.s",
+    "name": "Ananya Sharma",
+    "role": "Senior Backend Engineer",
+    "services": [
+      "ledger-service"
+    ]
+  },
+  {
+    "handle": "farhan.m",
+    "name": "Farhan Merchant",
+    "role": "Platform Engineer",
+    "services": [
+      "notification-service"
+    ]
+  },
+  {
+    "handle": "priya.r",
+    "name": "Priya Ramanathan",
+    "role": "Security & Auth Lead",
+    "services": [
+      "auth-service"
+    ]
+  },
+  {
+    "handle": "vikram.t",
+    "name": "Vikram Tiwari",
+    "role": "Backend Engineer",
+    "services": [
+      "kyc-service"
+    ]
+  },
+  {
+    "handle": "sneha.p",
+    "name": "Sneha Patil",
+    "role": "Payments Engineer",
+    "services": [
+      "payments-service"
+    ]
+  },
+  {
+    "handle": "arjun.n",
+    "name": "Arjun Nair",
+    "role": "Distributed Systems Engineer",
+    "services": [
+      "notification-service",
+      "payments-service"
+    ]
+  },
+  {
+    "handle": "divya.l",
+    "name": "Divya Krishnan",
+    "role": "Data & Ledger Engineer",
+    "services": [
+      "ledger-service",
+      "kyc-service"
+    ]
+  },
+  {
+    "handle": "karthik.b",
+    "name": "Karthik Balasubramanian",
+    "role": "SRE",
+    "services": [
+      "auth-service",
+      "payments-service"
+    ]
+  },
+  {
+    "handle": "meera.j",
+    "name": "Meera Joshi",
+    "role": "KYC & Compliance Engineer",
+    "services": [
+      "kyc-service",
+      "auth-service"
+    ]
+  }
+]

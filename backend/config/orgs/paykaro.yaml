@@ -1,0 +1,56 @@
+# Organization profile for DéjàDeploy.
+# Copy this file to backend/config/orgs/<your-org>.yaml and set DEJADEPLOY_ORG=<your-org>.
+# Everything PayKaro-specific (services, path keywords, risky config keys, deploy windows,
+# remediation hints) lives here instead of being hardcoded in Python.
+
+org: paykaro
+display_name: PayKaro
+default_service: payments-service
+
+# service name -> path/config keywords used to route a diff to the right memory bank
+services:
+  payments-service: [payments, upi, npci, pgbouncer, db_pool_max, retry_backoff]
+  ledger-service: [ledger, settlement, hikari, batch_size, isolation_level]
+  notification-service: [notif, notification, kafka, sms_provider, otpconsumer]
+  auth-service: [auth, jwt, jwks, redis_maxconn, otp_rate_limit]
+  kyc-service: [kyc, aadhaar, pan, vendor_timeout, max_upload_mb, s3_uploader]
+
+# Config keys that historically cause the highest-severity incidents
+high_risk_keys:
+  - DB_POOL_MAX
+  - KAFKA_CONSUMER_CONCURRENCY
+  - JWT_TTL
+  - VENDOR_TIMEOUT
+  - REDIS_MAXCONN
+  - ISOLATION_LEVEL
+  - BATCH_SIZE
+  - NPCI_TIMEOUT_MS
+  - RETRY_BACKOFF_MS
+
+# Concrete remediation hints surfaced in warnings
+key_fixes:
+  DB_POOL_MAX: "Also raise PgBouncer max_client_conn proportionally and validate Postgres max_connections."
+  KAFKA_CONSUMER_CONCURRENCY: "Cap KAFKA_CONSUMER_CONCURRENCY to topic partition count (<= 16) and ensure idempotent deduplication."
+  JWT_TTL: "Keep JWT_TTL short and verify token refresh/revocation paths in staging."
+  VENDOR_TIMEOUT: "Align vendor timeout with retry and circuit-breaker budgets."
+  REDIS_MAXCONN: "Size REDIS_MAXCONN against Redis connection limits and add backpressure."
+  ISOLATION_LEVEL: "Confirm the isolation-level change against locking behaviour under load."
+  BATCH_SIZE: "Reduce BATCH_SIZE and verify downstream consumers can drain the backlog."
+  NPCI_TIMEOUT_MS: "Restore a safe NPCI timeout and confirm retry/idempotency handling."
+  RETRY_BACKOFF_MS: "Use exponential backoff with jitter and verify retry budgets."
+
+# Reviewer feedback mentioning <key> is only honored if one of its tokens appears in the diff
+feedback_safeguards:
+  pgbouncer: [pgbouncer, max_client_conn]
+  presigned: [presigned]
+
+# Changing <key> is riskier unless <safeguard token> is present in the diff
+key_safeguards:
+  DB_POOL_MAX: pgbouncer
+
+# Deploy windows with historically elevated rollback rates
+risky_deploy_windows:
+  - service: payments-service
+    day: Friday
+    from_hour: 17
+    advice: "Avoid Friday evening deploy — historical payments-service deploys after 17:00 on Fridays have high rollback rates; schedule Monday 11:00 IST."

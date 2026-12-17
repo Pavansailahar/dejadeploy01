@@ -1,0 +1,36 @@
+# Minimal template for onboarding your own organization.
+# 1. Copy to backend/config/orgs/<your-org>.yaml
+# 2. Set DEJADEPLOY_ORG=<your-org> in .env
+# 3. Optionally create data/<your-org>/ for demo PRs, services.json and incidents.json
+#    (if the directory is missing, DéjàDeploy falls back to data/paykaro for the demo UI).
+
+org: acme
+display_name: Acme
+default_service: api
+
+services:
+  api: [api, server, handler, routes]
+  worker: [worker, queue, jobs, celery]
+  web: [frontend, web, ui, next]
+
+high_risk_keys:
+  - DATABASE_URL
+  - MAX_CONNECTIONS
+  - FEATURE_FLAGS
+
+key_fixes:
+  DATABASE_URL: "Verify connection pooling, migrations and rollback plan before deploying."
+  MAX_CONNECTIONS: "Check database connection limits and pooler configuration."
+  FEATURE_FLAGS: "Roll out flag changes gradually with a kill switch."
+
+feedback_safeguards:
+  migration: [migration]
+
+key_safeguards:
+  MAX_CONNECTIONS: migration
+
+risky_deploy_windows:
+  - service: api
+    day: Friday
+    from_hour: 16
+    advice: "Avoid Friday afternoon deploys for api; prefer Tuesday-Thursday mornings."

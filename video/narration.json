@@ -1,0 +1,74 @@
+{
+  "_about": "Single source of truth for voice-over and subtitles. 'caption' is shown on screen (backticks = code style); 'spoken' is the same sentence written so the TTS voice pronounces it correctly. minStart = earliest scene-relative frame; minAfterPrev = minimum frames after the previous line's start (gives each highlight time on screen). caption:false = the words are already on screen as the scene's main text.",
+  "voice": "Microsoft David Desktop",
+  "rate": "+10%",
+  "gapFrames": 8,
+  "tailFrames": 24,
+  "scenes": [
+    { "id": "title", "minLen": 120, "lines": [
+      { "id": "t1", "minStart": 22, "caption": false,
+        "text": "Every outage teaches your team a lesson — and then they forget it.",
+        "spoken": "Every outage teaches your team a lesson. <break time=\"150ms\"/> And then, they forget it." }
+    ]},
+    { "id": "pr", "minLen": 210, "lines": [
+      { "id": "p1", "minStart": 12,
+        "text": "Friday, 6:30 PM IST. A developer opens PR #412 on `payments-service`.",
+        "spoken": "Friday, six thirty P M, I S T. <break time=\"120ms\"/> A developer opens P R four twelve, on payments service." },
+      { "id": "p2", "minStart": 80,
+        "text": "It raises `DB_POOL_MAX` from 120 to 200.",
+        "spoken": "It raises D B pool max, from one twenty, to two hundred." },
+      { "id": "p3", "minStart": 152,
+        "text": "First, DéjàDeploy reviews it with Memory OFF.",
+        "spoken": "First, Day zhah Deploy reviews it with memory off." }
+    ]},
+    { "id": "off", "minLen": 210, "lines": [
+      { "id": "o1", "minStart": 10,
+        "text": "Without memory, it rates the change LOW risk.",
+        "spoken": "Without memory, it rates the change: low risk." },
+      { "id": "o2", "minAfterPrev": 60,
+        "text": "The advice is generic: add unit tests. No past incidents, no reviewer.",
+        "spoken": "The advice is generic: add unit tests. <break time=\"120ms\"/> No past incidents. No reviewer." }
+    ]},
+    { "id": "replay", "minLen": 300, "lines": [
+      { "id": "r1", "minStart": 6,
+        "text": "Now, turn Memory ON.",
+        "spoken": "Now, turn memory on." },
+      { "id": "r2", "minStart": 50,
+        "text": "Then replay six months of PayKaro history into Hindsight memory: 300 commits, 180 deploys and 25 incidents.",
+        "spoken": "Then replay six months of Pay Karo history into Hindsight memory: <break time=\"100ms\"/> three hundred commits, one hundred and eighty deploys, and twenty five incidents." }
+    ]},
+    { "id": "on", "minLen": 480, "lines": [
+      { "id": "n1", "minStart": 8,
+        "text": "Same PR, Memory ON: now it’s HIGH risk.",
+        "spoken": "Same P R. Memory on. <break time=\"120ms\"/> Now it's high risk." },
+      { "id": "n2", "minStart": 60,
+        "text": "It matches INC-2041 and INC-1987: two past UPI outages caused by the same change.",
+        "spoken": "It matches incident twenty forty one, and incident nineteen eighty seven. <break time=\"120ms\"/> Two past U P I outages, caused by the same change." },
+      { "id": "n3", "minAfterPrev": 90,
+        "text": "The fix: also raise PgBouncer `max_client_conn`.",
+        "spoken": "The fix: also raise P G Bouncer max client conn." },
+      { "id": "n4", "minAfterPrev": 90,
+        "text": "Suggested reviewer: @ravi.k, who resolved both outages.",
+        "spoken": "Suggested reviewer: Ravi K, who resolved both outages." },
+      { "id": "n5", "minAfterPrev": 90,
+        "text": "And it warns: avoid a Friday evening deploy.",
+        "spoken": "And it warns: avoid a Friday evening deploy." }
+    ]},
+    { "id": "why", "minLen": 240, "lines": [
+      { "id": "w1", "minStart": 14,
+        "text": "Click “Why?” to see the evidence behind the warning.",
+        "spoken": "Click, why, to see the evidence behind the warning." },
+      { "id": "w2", "minStart": 100,
+        "text": "Every cited incident must come from recalled memory.",
+        "spoken": "Every cited incident must come from recalled memory." }
+    ]},
+    { "id": "end", "minLen": 240, "lines": [
+      { "id": "e1", "minStart": 22, "caption": false,
+        "text": "DéjàDeploy helps teams avoid repeating outages.",
+        "spoken": "Day zhah Deploy helps teams avoid repeating outages." },
+      { "id": "e2", "minAfterPrev": 30, "caption": false,
+        "text": "Your team never ships the same outage twice.",
+        "spoken": "Your team never ships the same outage twice." }
+    ]}
+  ]
+}

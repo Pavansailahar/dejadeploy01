@@ -1,0 +1,10 @@
+{
+  "pr_number": 414,
+  "title": "docs: clarify local runbook instructions and structured log field",
+  "author": "divya.l",
+  "service": "ledger-service",
+  "base_branch": "main",
+  "head_branch": "docs/runbook-logging-cleanup",
+  "created_at": "2026-11-25T11:20:00+05:30",
+  "unified_diff": "diff --git a/README.md b/README.md\nindex 1120a44..8821b09 100644\n--- a/README.md\n+++ b/README.md\n@@ -14,3 +14,6 @@\n ## Local Development\n Run `./gradlew bootRun` with Java 21.\n+\n+### Troubleshooting\n+Check `/actuator/health` before running settlement tests.\ndiff --git a/src/main/java/com/paykaro/ledger/HealthLogger.java b/src/main/java/com/paykaro/ledger/HealthLogger.java\nindex 701ab12..9102bc3 100644\n--- a/src/main/java/com/paykaro/ledger/HealthLogger.java\n+++ b/src/main/java/com/paykaro/ledger/HealthLogger.java\n@@ -8,5 +8,5 @@ public class HealthLogger {\n     public void logStartup() {\n-        log.info(\"Ledger service started\");\n+        log.info(\"Ledger service started version=2.4.1\");\n     }\n }\n"
+}

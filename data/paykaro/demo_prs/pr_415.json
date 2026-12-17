@@ -1,0 +1,10 @@
+{
+  "pr_number": 415,
+  "title": "kyc: raise MAX_UPLOAD_MB from 10 to 20 with presigned S3 multipart enabled",
+  "author": "meera.j",
+  "service": "kyc-service",
+  "base_branch": "main",
+  "head_branch": "feat/kyc-presigned-upload-20mb",
+  "created_at": "2026-11-26T16:10:00+05:30",
+  "unified_diff": "diff --git a/config/kyc.yaml b/config/kyc.yaml\nindex 33c18b2..a192c44 100644\n--- a/config/kyc.yaml\n+++ b/config/kyc.yaml\n@@ -4,6 +4,7 @@ upload:\n-  MAX_UPLOAD_MB: 10\n+  MAX_UPLOAD_MB: 20\n+  USE_PRESIGNED_S3_MULTIPART: true\n   VENDOR_TIMEOUT: 5000\ndiff --git a/kyc/s3_uploader.py b/kyc/s3_uploader.py\nindex 9b02c11..e201f77 100644\n--- a/kyc/s3_uploader.py\n+++ b/kyc/s3_uploader.py\n@@ -10,4 +10,6 @@ def create_upload_target(merchant_id: str, size_mb: int) -> dict:\n     if size_mb > settings.MAX_UPLOAD_MB:\n         raise ValueError(\"File too large\")\n+    if settings.USE_PRESIGNED_S3_MULTIPART:\n+        return generate_presigned_multipart_url(merchant_id)\n     return buffer_and_upload(merchant_id)\n"
+}

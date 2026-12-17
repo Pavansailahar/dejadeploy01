@@ -1,0 +1,10 @@
+{
+  "pr_number": 412,
+  "title": "payments: increase DB_POOL_MAX to 200 for Big Billion Days",
+  "author": "sneha.p",
+  "service": "payments-service",
+  "base_branch": "main",
+  "head_branch": "perf/bbd-db-pool-200",
+  "created_at": "2026-11-27T18:30:00+05:30",
+  "unified_diff": "diff --git a/config/payments.yaml b/config/payments.yaml\nindex 8f31c02..c914d11 100644\n--- a/config/payments.yaml\n+++ b/config/payments.yaml\n@@ -12,7 +12,7 @@ service:\n   port: 8080\n database:\n-  DB_POOL_MAX: 120\n+  DB_POOL_MAX: 200\n   DB_POOL_MIN: 20\n   NPCI_TIMEOUT_MS: 8000\n   RETRY_BACKOFF_MS: 500\ndiff --git a/internal/db/pool.go b/internal/db/pool.go\nindex 41a90be..9b2210f 100644\n--- a/internal/db/pool.go\n+++ b/internal/db/pool.go\n@@ -24,6 +24,7 @@ func NewPool(cfg Config) (*pgxpool.Pool, error) {\n \tpoolCfg.MaxConns = int32(cfg.DBPoolMax)\n \tpoolCfg.MinConns = int32(cfg.DBPoolMin)\n+\t// Bumped for Big Billion Days UPI rush\n \treturn pgxpool.NewWithConfig(context.Background(), poolCfg)\n }\n"
+}

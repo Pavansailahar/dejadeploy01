@@ -1,0 +1,27 @@
+{
+  "name": "dejadeploy-demo-video",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "record": "node scripts/record.mjs",
+    "voice": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/make_voice.ps1",
+    "timeline": "python -I scripts/build_timeline.py",
+    "audio": "python -I scripts/make_audio.py public/audio/soundtrack.wav",
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts DejaDeployDemo out/dejadeploy-demo.mp4 --browser-executable=\"C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe\" --audio-codec=aac --audio-bitrate=192k",
+    "master": "python -I scripts/master.py out/dejadeploy-demo.mp4",
+    "build": "npm run voice && npm run timeline && npm run audio && npm run render && npm run master"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.550",
+    "lucide-react": "^0.468.0",
+    "playwright-core": "^1.66.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.33",
+    "typescript": "^7.0.2"
+  }
+}

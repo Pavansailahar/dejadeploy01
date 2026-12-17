@@ -1,0 +1,71 @@
+[
+  {
+    "id": "payments-service",
+    "description": "UPI collect/pay, NPCI switch integration",
+    "stack": [
+      "Go",
+      "Postgres",
+      "PgBouncer"
+    ],
+    "key_configs": [
+      "DB_POOL_MAX",
+      "NPCI_TIMEOUT_MS",
+      "RETRY_BACKOFF_MS"
+    ],
+    "primary_owner": "ravi.k"
+  },
+  {
+    "id": "ledger-service",
+    "description": "Double-entry settlement and reconciliation ledger",
+    "stack": [
+      "Java Spring",
+      "Postgres"
+    ],
+    "key_configs": [
+      "BATCH_SIZE",
+      "ISOLATION_LEVEL"
+    ],
+    "primary_owner": "ananya.s"
+  },
+  {
+    "id": "notification-service",
+    "description": "OTP SMS, push alerts, and WhatsApp receipts",
+    "stack": [
+      "Node.js",
+      "Kafka"
+    ],
+    "key_configs": [
+      "KAFKA_CONSUMER_CONCURRENCY",
+      "SMS_PROVIDER"
+    ],
+    "primary_owner": "farhan.m"
+  },
+  {
+    "id": "auth-service",
+    "description": "OTP login, JWT issuance, and device sessions",
+    "stack": [
+      "Python FastAPI",
+      "Redis"
+    ],
+    "key_configs": [
+      "JWT_TTL",
+      "REDIS_MAXCONN",
+      "OTP_RATE_LIMIT"
+    ],
+    "primary_owner": "priya.r"
+  },
+  {
+    "id": "kyc-service",
+    "description": "PAN and Aadhaar verification pipeline",
+    "stack": [
+      "Python",
+      "S3",
+      "3rd-party API"
+    ],
+    "key_configs": [
+      "VENDOR_TIMEOUT",
+      "MAX_UPLOAD_MB"
+    ],
+    "primary_owner": "vikram.t"
+  }
+]

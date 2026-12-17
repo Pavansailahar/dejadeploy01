@@ -1,0 +1,3667 @@
+[
+  {
+    "sha": "57cd44006dcb",
+    "service": "ledger-service",
+    "author": "divya.l",
+    "timestamp": "2026-06-01T13:54:00+05:30",
+    "message": "ledger: Refactor unit test fixtures for ledger-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Refactor unit test fixtures for ledger-service CI."
+  },
+  {
+    "sha": "d18943bdeebe",
+    "service": "auth-service",
+    "author": "meera.j",
+    "timestamp": "2026-06-01T17:29:00+05:30",
+    "message": "auth: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "60aecbfc19c8",
+    "service": "kyc-service",
+    "author": "vikram.t",
+    "timestamp": "2026-06-02T10:45:00+05:30",
+    "message": "kyc: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "ae289017ab74",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-06-02T11:55:00+05:30",
+    "message": "notification: Refactor unit test fixtures for notification-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Refactor unit test fixtures for notification-service CI."
+  },
+  {
+    "sha": "2720ddd686fa",
+    "service": "kyc-service",
+    "author": "vikram.t",
+    "timestamp": "2026-06-02T12:19:00+05:30",
+    "message": "kyc: Refactor unit test fixtures for kyc-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Refactor unit test fixtures for kyc-service CI."
+  },
+  {
+    "sha": "2a6b792cfae1",
+    "service": "auth-service",
+    "author": "meera.j",
+    "timestamp": "2026-06-03T10:04:00+05:30",
+    "message": "auth: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "1a02a9bb34ff",
+    "service": "payments-service",
+    "author": "karthik.b",
+    "timestamp": "2026-06-04T13:34:00+05:30",
+    "message": "payments: Add Prometheus histogram labels for payments-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Add Prometheus histogram labels for payments-service latency."
+  },
+  {
+    "sha": "4db5d63f0548",
+    "service": "auth-service",
+    "author": "priya.r",
+    "timestamp": "2026-06-04T18:18:00+05:30",
+    "message": "auth: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "007512e75aa1",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-06-05T14:19:00+05:30",
+    "message": "kyc: Refactor unit test fixtures for kyc-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Refactor unit test fixtures for kyc-service CI."
+  },
+  {
+    "sha": "030026d931bd",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-06-05T14:50:00+05:30",
+    "message": "notification: Add Prometheus histogram labels for notification-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add Prometheus histogram labels for notification-service latency."
+  },
+  {
+    "sha": "4d27fb5817ba",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-06-07T11:47:00+05:30",
+    "message": "ledger: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "05904abb0fd6",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-06-08T10:56:00+05:30",
+    "message": "kyc: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "698234512a64",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-06-08T11:17:00+05:30",
+    "message": "payments: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "c3e02ab47f71",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-06-08T16:54:00+05:30",
+    "message": "auth: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "24f2e9441314",
+    "service": "auth-service",
+    "author": "priya.r",
+    "timestamp": "2026-06-08T18:51:00+05:30",
+    "message": "auth: Refactor unit test fixtures for auth-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Refactor unit test fixtures for auth-service CI."
+  },
+  {
+    "sha": "f0b22a967d35",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-06-09T18:23:00+05:30",
+    "message": "notification: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "b7995d27d32b",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-06-10T09:23:00+05:30",
+    "message": "auth: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "0bb661eef969",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-06-10T11:32:00+05:30",
+    "message": "ledger: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "8aa5ac1a3198",
+    "service": "payments-service",
+    "author": "karthik.b",
+    "timestamp": "2026-06-10T13:12:00+05:30",
+    "message": "payments: Add Prometheus histogram labels for payments-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Add Prometheus histogram labels for payments-service latency."
+  },
+  {
+    "sha": "a27ffa341896",
+    "service": "payments-service",
+    "author": "sneha.p",
+    "timestamp": "2026-06-11T12:45:00+05:30",
+    "message": "payments: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "d1af12af88ba",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-06-12T15:00:00+05:30",
+    "message": "ledger: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "9d7760bab20f",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-06-13T18:30:00+05:30",
+    "message": "notification: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "5d128985c353",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-06-14T11:10:00+05:30",
+    "message": "notification: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "8e93975b2986",
+    "service": "auth-service",
+    "author": "meera.j",
+    "timestamp": "2026-06-14T13:38:00+05:30",
+    "message": "auth: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "5645858b400e",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-06-14T13:55:00+05:30",
+    "message": "notification: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "7c29e0a8b59d",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-06-15T13:22:00+05:30",
+    "message": "payments: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "c18f208afc6e",
+    "service": "kyc-service",
+    "author": "vikram.t",
+    "timestamp": "2026-06-15T17:05:00+05:30",
+    "message": "kyc: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "bccd01d07986",
+    "service": "ledger-service",
+    "author": "ravi.k",
+    "timestamp": "2026-06-17T14:01:00+05:30",
+    "message": "ledger: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "6235b0fc2890",
+    "service": "auth-service",
+    "author": "meera.j",
+    "timestamp": "2026-06-17T15:24:00+05:30",
+    "message": "auth: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "0c345883fa26",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-06-18T13:22:00+05:30",
+    "message": "notification: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "00c1d29841ae",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-06-19T09:29:00+05:30",
+    "message": "auth: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "151a38e01981",
+    "service": "ledger-service",
+    "author": "divya.l",
+    "timestamp": "2026-06-20T11:49:00+05:30",
+    "message": "ledger: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "1b4d6d56c154",
+    "service": "auth-service",
+    "author": "priya.r",
+    "timestamp": "2026-06-20T16:51:00+05:30",
+    "message": "auth: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "50a90dacea5a",
+    "service": "auth-service",
+    "author": "priya.r",
+    "timestamp": "2026-06-21T14:38:00+05:30",
+    "message": "auth: Refactor unit test fixtures for auth-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Refactor unit test fixtures for auth-service CI."
+  },
+  {
+    "sha": "26a6a63ba29c",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-06-21T16:01:00+05:30",
+    "message": "auth: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "0c45d68990b5",
+    "service": "ledger-service",
+    "author": "divya.l",
+    "timestamp": "2026-06-22T13:32:00+05:30",
+    "message": "ledger: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "1e68a7302118",
+    "service": "payments-service",
+    "author": "karthik.b",
+    "timestamp": "2026-06-25T14:51:00+05:30",
+    "message": "payments: Refactor unit test fixtures for payments-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Refactor unit test fixtures for payments-service CI."
+  },
+  {
+    "sha": "4b2fea94d882",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-06-26T10:54:00+05:30",
+    "message": "kyc: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "d0565c65fd31",
+    "service": "payments-service",
+    "author": "karthik.b",
+    "timestamp": "2026-06-26T17:58:00+05:30",
+    "message": "payments: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "8bb874d87405",
+    "service": "ledger-service",
+    "author": "ravi.k",
+    "timestamp": "2026-06-27T11:16:00+05:30",
+    "message": "ledger: Refactor unit test fixtures for ledger-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Refactor unit test fixtures for ledger-service CI."
+  },
+  {
+    "sha": "fbc4aa84448e",
+    "service": "ledger-service",
+    "author": "divya.l",
+    "timestamp": "2026-06-27T14:49:00+05:30",
+    "message": "ledger: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "e9fb021b7cd5",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-06-28T18:01:00+05:30",
+    "message": "ledger: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "318b7d340cfa",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-06-28T18:27:00+05:30",
+    "message": "notification: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "4a5b9f8de1a2",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-06-29T11:40:00+05:30",
+    "message": "payments: Refactor unit test fixtures for payments-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Refactor unit test fixtures for payments-service CI."
+  },
+  {
+    "sha": "92fa6c132132",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-06-30T15:01:00+05:30",
+    "message": "auth: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "2ce689788848",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-06-30T16:04:00+05:30",
+    "message": "notification: Refactor unit test fixtures for notification-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Refactor unit test fixtures for notification-service CI."
+  },
+  {
+    "sha": "006b5dccefb3",
+    "service": "auth-service",
+    "author": "meera.j",
+    "timestamp": "2026-06-30T18:13:00+05:30",
+    "message": "auth: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "1b49c4d48d9a",
+    "service": "payments-service",
+    "author": "sneha.p",
+    "timestamp": "2026-06-30T19:47:00+05:30",
+    "message": "payments: tune DB_POOL_MAX 40->75 for month-end SIP mandates",
+    "files_changed": [
+      "config/payments.yaml"
+    ],
+    "config_keys_changed": [
+      "DB_POOL_MAX"
+    ],
+    "diff_summary": "DB_POOL_MAX raised without updating PgBouncer pool_size; connection wait queue backed up."
+  },
+  {
+    "sha": "5a46cd330e48",
+    "service": "payments-service",
+    "author": "karthik.b",
+    "timestamp": "2026-07-01T11:31:00+05:30",
+    "message": "payments: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "777f28d078cb",
+    "service": "payments-service",
+    "author": "sneha.p",
+    "timestamp": "2026-07-02T16:08:00+05:30",
+    "message": "payments: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "9c238ba3293b",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-07-05T09:22:00+05:30",
+    "message": "payments: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "818f98231785",
+    "service": "auth-service",
+    "author": "meera.j",
+    "timestamp": "2026-07-06T16:28:00+05:30",
+    "message": "auth: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "51507d9f4f42",
+    "service": "auth-service",
+    "author": "priya.r",
+    "timestamp": "2026-07-07T09:05:00+05:30",
+    "message": "auth: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "91b451ab8ecc",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-07-07T10:03:00+05:30",
+    "message": "ledger: Refactor unit test fixtures for ledger-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Refactor unit test fixtures for ledger-service CI."
+  },
+  {
+    "sha": "21d647482621",
+    "service": "kyc-service",
+    "author": "vikram.t",
+    "timestamp": "2026-07-07T13:27:00+05:30",
+    "message": "kyc: Add Prometheus histogram labels for kyc-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Add Prometheus histogram labels for kyc-service latency."
+  },
+  {
+    "sha": "c591b49eb3f7",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-07-08T11:02:00+05:30",
+    "message": "payments: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "dec021648838",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-07-09T16:04:00+05:30",
+    "message": "notification: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "40dd342e7eac",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-07-09T16:34:00+05:30",
+    "message": "notification: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "cf1e0afdfa4b",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-07-10T11:11:00+05:30",
+    "message": "kyc: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "bde141b08fa7",
+    "service": "auth-service",
+    "author": "meera.j",
+    "timestamp": "2026-07-10T12:55:00+05:30",
+    "message": "auth: Refactor unit test fixtures for auth-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Refactor unit test fixtures for auth-service CI."
+  },
+  {
+    "sha": "10c86348afad",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-07-10T16:04:00+05:30",
+    "message": "notification: Add Prometheus histogram labels for notification-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add Prometheus histogram labels for notification-service latency."
+  },
+  {
+    "sha": "abf4afe2fcf9",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-07-10T17:16:00+05:30",
+    "message": "payments: lower NPCI_TIMEOUT_MS 8000->3500 to fail fast",
+    "files_changed": [
+      "config/payments.yaml",
+      "internal/npci/client.go"
+    ],
+    "config_keys_changed": [
+      "NPCI_TIMEOUT_MS"
+    ],
+    "diff_summary": "Friday evening deploy lowered NPCI_TIMEOUT_MS below P95 NPCI bank switch latency during salary-week traffic."
+  },
+  {
+    "sha": "c94e6cd61602",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-07-13T13:58:00+05:30",
+    "message": "notification: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "6aa0ab50c241",
+    "service": "auth-service",
+    "author": "meera.j",
+    "timestamp": "2026-07-13T16:58:00+05:30",
+    "message": "auth: Refactor unit test fixtures for auth-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Refactor unit test fixtures for auth-service CI."
+  },
+  {
+    "sha": "92dd74611516",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-07-15T10:42:00+05:30",
+    "message": "kyc: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "809ea4c2f553",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-07-15T16:33:00+05:30",
+    "message": "notification: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "fef6586617a0",
+    "service": "auth-service",
+    "author": "meera.j",
+    "timestamp": "2026-07-15T18:36:00+05:30",
+    "message": "auth: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "ec2c904958ba",
+    "service": "kyc-service",
+    "author": "vikram.t",
+    "timestamp": "2026-07-17T13:20:00+05:30",
+    "message": "kyc: cut VENDOR_TIMEOUT 5000->1500 for snappier onboarding UI",
+    "files_changed": [
+      "config/kyc.yaml",
+      "kyc/vendor_client.py"
+    ],
+    "config_keys_changed": [
+      "VENDOR_TIMEOUT"
+    ],
+    "diff_summary": "UIDAI/NSDL partner APIs average 2.1s p95 latency; reducing VENDOR_TIMEOUT to 1500ms aborted valid responses."
+  },
+  {
+    "sha": "8eb20bebd4c2",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-07-20T12:08:00+05:30",
+    "message": "notification: Refactor unit test fixtures for notification-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Refactor unit test fixtures for notification-service CI."
+  },
+  {
+    "sha": "a0a6a1756331",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-07-21T10:37:00+05:30",
+    "message": "auth: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "ff06daa13235",
+    "service": "kyc-service",
+    "author": "meera.j",
+    "timestamp": "2026-07-21T15:07:00+05:30",
+    "message": "kyc: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "488c3a87775c",
+    "service": "payments-service",
+    "author": "sneha.p",
+    "timestamp": "2026-07-22T09:39:00+05:30",
+    "message": "payments: Refactor unit test fixtures for payments-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Refactor unit test fixtures for payments-service CI."
+  },
+  {
+    "sha": "8c9079db95ed",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-07-24T12:16:00+05:30",
+    "message": "payments: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "caedcd61603b",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-07-24T19:42:00+05:30",
+    "message": "ledger: switch ISOLATION_LEVEL to SERIALIZABLE and raise BATCH_SIZE to 5000",
+    "files_changed": [
+      "src/main/resources/application.yml",
+      "src/main/java/com/paykaro/ledger/BatchSettler.java"
+    ],
+    "config_keys_changed": [
+      "ISOLATION_LEVEL",
+      "BATCH_SIZE"
+    ],
+    "diff_summary": "Large BATCH_SIZE=5000 combined with SERIALIZABLE isolation caused lock escalation and Postgres serialization failures."
+  },
+  {
+    "sha": "c1e8e45b21d0",
+    "service": "kyc-service",
+    "author": "meera.j",
+    "timestamp": "2026-07-25T11:42:00+05:30",
+    "message": "kyc: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "521078801eb7",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-07-25T17:48:00+05:30",
+    "message": "kyc: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "7dddb5d5a99c",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-07-26T09:37:00+05:30",
+    "message": "ledger: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "67f5e770f1b0",
+    "service": "kyc-service",
+    "author": "meera.j",
+    "timestamp": "2026-07-26T15:28:00+05:30",
+    "message": "kyc: Refactor unit test fixtures for kyc-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Refactor unit test fixtures for kyc-service CI."
+  },
+  {
+    "sha": "769d3258b264",
+    "service": "ledger-service",
+    "author": "ravi.k",
+    "timestamp": "2026-07-26T16:17:00+05:30",
+    "message": "ledger: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "886d57272df9",
+    "service": "payments-service",
+    "author": "karthik.b",
+    "timestamp": "2026-07-27T11:51:00+05:30",
+    "message": "payments: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "12dd75e811c7",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-07-27T14:49:00+05:30",
+    "message": "notification: Refactor unit test fixtures for notification-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Refactor unit test fixtures for notification-service CI."
+  },
+  {
+    "sha": "cc2bf31253f4",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-07-29T12:01:00+05:30",
+    "message": "notification: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "e71b9ed5539d",
+    "service": "kyc-service",
+    "author": "vikram.t",
+    "timestamp": "2026-07-30T16:40:00+05:30",
+    "message": "kyc: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "d0d6b976c7e3",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-07-31T13:14:00+05:30",
+    "message": "notification: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "96e38398c373",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-07-31T14:06:00+05:30",
+    "message": "auth: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "035ac34a8164",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-07-31T18:20:00+05:30",
+    "message": "payments: Add Prometheus histogram labels for payments-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Add Prometheus histogram labels for payments-service latency."
+  },
+  {
+    "sha": "c2241c4c679e",
+    "service": "ledger-service",
+    "author": "divya.l",
+    "timestamp": "2026-08-01T13:51:00+05:30",
+    "message": "ledger: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "23d27c5433c5",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-08-01T15:30:00+05:30",
+    "message": "auth: raise REDIS_MAXCONN 100->400 for marketing campaign",
+    "files_changed": [
+      "config/auth.env",
+      "app/redis_pool.py"
+    ],
+    "config_keys_changed": [
+      "REDIS_MAXCONN"
+    ],
+    "diff_summary": "Connection buffers consumed Redis RAM and triggered allkeys-lru eviction of live OTP tokens."
+  },
+  {
+    "sha": "01cdc5031352",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-08-01T15:40:00+05:30",
+    "message": "payments: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "ff2cfb7cab7c",
+    "service": "auth-service",
+    "author": "meera.j",
+    "timestamp": "2026-08-01T16:41:00+05:30",
+    "message": "auth: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "14432063ebe2",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-08-02T11:41:00+05:30",
+    "message": "auth: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "d5ae818cfd0f",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-08-02T14:18:00+05:30",
+    "message": "notification: Refactor unit test fixtures for notification-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Refactor unit test fixtures for notification-service CI."
+  },
+  {
+    "sha": "6369f937ef0d",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-08-02T16:39:00+05:30",
+    "message": "payments: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "9828eedf6595",
+    "service": "auth-service",
+    "author": "meera.j",
+    "timestamp": "2026-08-03T13:10:00+05:30",
+    "message": "auth: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "b5f71fcf718d",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-08-03T17:34:00+05:30",
+    "message": "notification: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "0fcb9aba9f9f",
+    "service": "kyc-service",
+    "author": "vikram.t",
+    "timestamp": "2026-08-04T09:41:00+05:30",
+    "message": "kyc: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "28ebd779143f",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-08-05T12:53:00+05:30",
+    "message": "payments: Refactor unit test fixtures for payments-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Refactor unit test fixtures for payments-service CI."
+  },
+  {
+    "sha": "907ade727faa",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-08-06T12:53:00+05:30",
+    "message": "auth: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "a56a47b6d324",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-08-06T14:17:00+05:30",
+    "message": "ledger: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "df3298d3f980",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-08-07T15:08:00+05:30",
+    "message": "notification: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "ae66437ca3d6",
+    "service": "auth-service",
+    "author": "priya.r",
+    "timestamp": "2026-08-07T17:48:00+05:30",
+    "message": "auth: Refactor unit test fixtures for auth-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Refactor unit test fixtures for auth-service CI."
+  },
+  {
+    "sha": "0f71c24c6328",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-08-08T10:13:00+05:30",
+    "message": "notification: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "96c4d8862121",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-08-08T12:30:00+05:30",
+    "message": "notif: switch primary SMS_PROVIDER from gupshup to kaleyra_v2",
+    "files_changed": [
+      "config/notifications.json",
+      "src/providers/smsRouter.ts"
+    ],
+    "config_keys_changed": [
+      "SMS_PROVIDER"
+    ],
+    "diff_summary": "kaleyra_v2 DLT template ID header mapping omitted PE_ID in production env."
+  },
+  {
+    "sha": "c8a6c8b3fd8c",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-08-09T10:51:00+05:30",
+    "message": "payments: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "01e107dfd381",
+    "service": "payments-service",
+    "author": "sneha.p",
+    "timestamp": "2026-08-09T13:38:00+05:30",
+    "message": "payments: Refactor unit test fixtures for payments-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Refactor unit test fixtures for payments-service CI."
+  },
+  {
+    "sha": "5fd978e8c6f2",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-08-09T14:20:00+05:30",
+    "message": "notification: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "4b744885c0ef",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-08-09T17:34:00+05:30",
+    "message": "notification: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "523b3df6776a",
+    "service": "kyc-service",
+    "author": "meera.j",
+    "timestamp": "2026-08-09T18:51:00+05:30",
+    "message": "kyc: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "0c937dfae551",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-08-10T09:04:00+05:30",
+    "message": "notification: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "dfed85a11768",
+    "service": "kyc-service",
+    "author": "meera.j",
+    "timestamp": "2026-08-12T10:53:00+05:30",
+    "message": "kyc: Refactor unit test fixtures for kyc-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Refactor unit test fixtures for kyc-service CI."
+  },
+  {
+    "sha": "436f70e3be02",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-08-13T12:27:00+05:30",
+    "message": "payments: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "a173fceab0ab",
+    "service": "payments-service",
+    "author": "karthik.b",
+    "timestamp": "2026-08-13T17:10:00+05:30",
+    "message": "payments: Add Prometheus histogram labels for payments-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Add Prometheus histogram labels for payments-service latency."
+  },
+  {
+    "sha": "cfbb256a0199",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-08-14T09:14:00+05:30",
+    "message": "kyc: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "7655d0daa166",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-08-15T12:25:00+05:30",
+    "message": "payments: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "38cc72ac9e18",
+    "service": "payments-service",
+    "author": "sneha.p",
+    "timestamp": "2026-08-15T18:33:00+05:30",
+    "message": "payments: raise DB_POOL_MAX 50->100 ahead of Independence Day sale",
+    "files_changed": [
+      "config/payments.yaml",
+      "internal/db/pool.go"
+    ],
+    "config_keys_changed": [
+      "DB_POOL_MAX"
+    ],
+    "diff_summary": "Raised DB_POOL_MAX from 50 to 100 in config/payments.yaml without raising PgBouncer max_client_conn (120) or Postgres max_connections across 3 replicas."
+  },
+  {
+    "sha": "d3ddc98a4851",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-08-16T18:27:00+05:30",
+    "message": "auth: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "bfc3cd210912",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-08-17T09:45:00+05:30",
+    "message": "notification: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "02ad40b9be1e",
+    "service": "auth-service",
+    "author": "meera.j",
+    "timestamp": "2026-08-17T15:07:00+05:30",
+    "message": "auth: Refactor unit test fixtures for auth-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Refactor unit test fixtures for auth-service CI."
+  },
+  {
+    "sha": "5857755235a0",
+    "service": "kyc-service",
+    "author": "meera.j",
+    "timestamp": "2026-08-17T18:51:00+05:30",
+    "message": "kyc: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "b90b1c76bbe5",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-08-18T12:03:00+05:30",
+    "message": "payments: Refactor unit test fixtures for payments-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Refactor unit test fixtures for payments-service CI."
+  },
+  {
+    "sha": "478b3a69df5c",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-08-19T17:25:00+05:30",
+    "message": "payments: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "47104b4e2893",
+    "service": "payments-service",
+    "author": "sneha.p",
+    "timestamp": "2026-08-20T10:47:00+05:30",
+    "message": "payments: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "9b153ad19e32",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-08-21T16:55:00+05:30",
+    "message": "kyc: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "8983f75b7cae",
+    "service": "kyc-service",
+    "author": "meera.j",
+    "timestamp": "2026-08-22T16:05:00+05:30",
+    "message": "kyc: bump MAX_UPLOAD_MB 10->50 without multipart presigned URLs",
+    "files_changed": [
+      "config/kyc.yaml",
+      "kyc/s3_uploader.py"
+    ],
+    "config_keys_changed": [
+      "MAX_UPLOAD_MB"
+    ],
+    "diff_summary": "Streaming 50MB buffers synchronously through FastAPI workers saturated outbound S3 sockets and worker memory."
+  },
+  {
+    "sha": "bfacb9d672fc",
+    "service": "ledger-service",
+    "author": "divya.l",
+    "timestamp": "2026-08-23T09:14:00+05:30",
+    "message": "ledger: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "585bf01cff19",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-08-23T10:00:00+05:30",
+    "message": "notification: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "b4746660a75d",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-08-23T14:48:00+05:30",
+    "message": "ledger: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "646c312052a9",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-08-24T10:32:00+05:30",
+    "message": "payments: Refactor unit test fixtures for payments-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Refactor unit test fixtures for payments-service CI."
+  },
+  {
+    "sha": "c58e0bbcf3e7",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-08-24T10:35:00+05:30",
+    "message": "notification: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "c15d1e0a0f50",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-08-25T10:37:00+05:30",
+    "message": "notification: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "4a360c93d126",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-08-25T12:08:00+05:30",
+    "message": "payments: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "f9a9565790e9",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-08-26T18:03:00+05:30",
+    "message": "auth: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "4dd36dca306b",
+    "service": "kyc-service",
+    "author": "meera.j",
+    "timestamp": "2026-08-27T09:54:00+05:30",
+    "message": "kyc: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "5cb9acd368a4",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-08-27T17:17:00+05:30",
+    "message": "notification: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "9804d7e837f8",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-08-28T17:27:00+05:30",
+    "message": "payments: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "e14cc7780ced",
+    "service": "payments-service",
+    "author": "sneha.p",
+    "timestamp": "2026-08-28T17:57:00+05:30",
+    "message": "payments: cut RETRY_BACKOFF_MS 500->50 for faster UPI retries",
+    "files_changed": [
+      "config/payments.yaml",
+      "internal/npci/retry.go"
+    ],
+    "config_keys_changed": [
+      "RETRY_BACKOFF_MS"
+    ],
+    "diff_summary": "50ms retry backoff without jitter amplified transient bank timeouts into a 12x request burst."
+  },
+  {
+    "sha": "b95102bd139d",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-08-29T09:26:00+05:30",
+    "message": "ledger: Add Prometheus histogram labels for ledger-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Add Prometheus histogram labels for ledger-service latency."
+  },
+  {
+    "sha": "c24c0e0df510",
+    "service": "payments-service",
+    "author": "sneha.p",
+    "timestamp": "2026-08-29T14:46:00+05:30",
+    "message": "payments: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "f3e6c70aa9ac",
+    "service": "payments-service",
+    "author": "karthik.b",
+    "timestamp": "2026-08-29T15:21:00+05:30",
+    "message": "payments: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "09b4244b8381",
+    "service": "auth-service",
+    "author": "priya.r",
+    "timestamp": "2026-08-30T13:48:00+05:30",
+    "message": "auth: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "c5410b4b3fec",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-08-30T16:17:00+05:30",
+    "message": "kyc: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "d0ed4f8dfc22",
+    "service": "payments-service",
+    "author": "karthik.b",
+    "timestamp": "2026-09-01T16:45:00+05:30",
+    "message": "payments: Refactor unit test fixtures for payments-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Refactor unit test fixtures for payments-service CI."
+  },
+  {
+    "sha": "1d89397ec120",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-09-02T09:57:00+05:30",
+    "message": "payments: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "f9fae9d4ad6c",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-09-03T09:53:00+05:30",
+    "message": "auth: tighten OTP_RATE_LIMIT from 5/min to 1/min per IP",
+    "files_changed": [
+      "config/auth.env",
+      "app/rate_limiter.py"
+    ],
+    "config_keys_changed": [
+      "OTP_RATE_LIMIT"
+    ],
+    "diff_summary": "Carrier NAT gateways (Jio/Airtel CGNAT) share public IPs across thousands of users; IP-based 1/min limit caused false blocks."
+  },
+  {
+    "sha": "09c98a78ccb9",
+    "service": "kyc-service",
+    "author": "vikram.t",
+    "timestamp": "2026-09-03T18:35:00+05:30",
+    "message": "kyc: Refactor unit test fixtures for kyc-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Refactor unit test fixtures for kyc-service CI."
+  },
+  {
+    "sha": "a23232803a1e",
+    "service": "kyc-service",
+    "author": "meera.j",
+    "timestamp": "2026-09-05T16:59:00+05:30",
+    "message": "kyc: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "09a0ee75e8a1",
+    "service": "payments-service",
+    "author": "sneha.p",
+    "timestamp": "2026-09-06T09:24:00+05:30",
+    "message": "payments: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "a5d22d1ca09e",
+    "service": "ledger-service",
+    "author": "ravi.k",
+    "timestamp": "2026-09-06T17:45:00+05:30",
+    "message": "ledger: Refactor unit test fixtures for ledger-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Refactor unit test fixtures for ledger-service CI."
+  },
+  {
+    "sha": "1caa624024a7",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-09-06T18:33:00+05:30",
+    "message": "notification: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "e48c78fbb878",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-09-07T10:23:00+05:30",
+    "message": "notification: Refactor unit test fixtures for notification-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Refactor unit test fixtures for notification-service CI."
+  },
+  {
+    "sha": "db3c91f60cf4",
+    "service": "ledger-service",
+    "author": "ravi.k",
+    "timestamp": "2026-09-07T11:45:00+05:30",
+    "message": "ledger: Refactor unit test fixtures for ledger-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Refactor unit test fixtures for ledger-service CI."
+  },
+  {
+    "sha": "f062cf6266a6",
+    "service": "ledger-service",
+    "author": "divya.l",
+    "timestamp": "2026-09-07T12:54:00+05:30",
+    "message": "ledger: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "bae01ba48737",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-09-07T16:06:00+05:30",
+    "message": "notification: Refactor unit test fixtures for notification-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Refactor unit test fixtures for notification-service CI."
+  },
+  {
+    "sha": "a5b24ae1a563",
+    "service": "kyc-service",
+    "author": "vikram.t",
+    "timestamp": "2026-09-08T16:02:00+05:30",
+    "message": "kyc: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "39873c007ad1",
+    "service": "ledger-service",
+    "author": "divya.l",
+    "timestamp": "2026-09-09T13:22:00+05:30",
+    "message": "ledger: add composite index on settlement_entries without CONCURRENTLY",
+    "files_changed": [
+      "migrations/V042__settlement_idx.sql"
+    ],
+    "config_keys_changed": [
+      "BATCH_SIZE"
+    ],
+    "diff_summary": "CREATE INDEX without CONCURRENTLY acquired ShareLock on 90M-row settlement_entries table."
+  },
+  {
+    "sha": "b1ba7bc6be80",
+    "service": "kyc-service",
+    "author": "vikram.t",
+    "timestamp": "2026-09-09T18:36:00+05:30",
+    "message": "kyc: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "7f33bd23e88d",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-09-10T09:27:00+05:30",
+    "message": "notification: Add Prometheus histogram labels for notification-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add Prometheus histogram labels for notification-service latency."
+  },
+  {
+    "sha": "cf1f0b5ad3cd",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-09-10T13:12:00+05:30",
+    "message": "notification: Add Prometheus histogram labels for notification-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add Prometheus histogram labels for notification-service latency."
+  },
+  {
+    "sha": "30ec0d009a69",
+    "service": "auth-service",
+    "author": "meera.j",
+    "timestamp": "2026-09-11T14:14:00+05:30",
+    "message": "auth: Refactor unit test fixtures for auth-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Refactor unit test fixtures for auth-service CI."
+  },
+  {
+    "sha": "d13c587ba098",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-09-12T13:35:00+05:30",
+    "message": "auth: Refactor unit test fixtures for auth-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Refactor unit test fixtures for auth-service CI."
+  },
+  {
+    "sha": "c4376e89dbe8",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-09-12T14:51:00+05:30",
+    "message": "payments: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "ebf126817872",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-09-13T12:06:00+05:30",
+    "message": "ledger: Add Prometheus histogram labels for ledger-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Add Prometheus histogram labels for ledger-service latency."
+  },
+  {
+    "sha": "5d89b955e91d",
+    "service": "auth-service",
+    "author": "meera.j",
+    "timestamp": "2026-09-13T13:02:00+05:30",
+    "message": "auth: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "8403d091b485",
+    "service": "ledger-service",
+    "author": "ravi.k",
+    "timestamp": "2026-09-13T16:30:00+05:30",
+    "message": "ledger: Refactor unit test fixtures for ledger-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Refactor unit test fixtures for ledger-service CI."
+  },
+  {
+    "sha": "c5f6a9cfa7dd",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-09-14T15:30:00+05:30",
+    "message": "notif: increase KAFKA_CONSUMER_CONCURRENCY 8->24 for receipt backlog",
+    "files_changed": [
+      "config/notifications.json"
+    ],
+    "config_keys_changed": [
+      "KAFKA_CONSUMER_CONCURRENCY"
+    ],
+    "diff_summary": "Concurrency 24 exceeded 16 partitions and triggered consumer group churn + duplicate delivery."
+  },
+  {
+    "sha": "be54b77d3941",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-09-14T16:18:00+05:30",
+    "message": "ledger: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "2250d0a92e70",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-09-14T16:55:00+05:30",
+    "message": "notification: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "acce90e33029",
+    "service": "ledger-service",
+    "author": "divya.l",
+    "timestamp": "2026-09-14T18:43:00+05:30",
+    "message": "ledger: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "001e622a131e",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-09-15T10:20:00+05:30",
+    "message": "auth: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "ac2dc9142e49",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-09-15T11:12:00+05:30",
+    "message": "notification: Refactor unit test fixtures for notification-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Refactor unit test fixtures for notification-service CI."
+  },
+  {
+    "sha": "eafd97a1d9d2",
+    "service": "ledger-service",
+    "author": "divya.l",
+    "timestamp": "2026-09-15T11:42:00+05:30",
+    "message": "ledger: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "4e20e0c3549d",
+    "service": "payments-service",
+    "author": "sneha.p",
+    "timestamp": "2026-09-16T17:07:00+05:30",
+    "message": "payments: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "57d73845ed2b",
+    "service": "kyc-service",
+    "author": "meera.j",
+    "timestamp": "2026-09-17T10:49:00+05:30",
+    "message": "kyc: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "2ce73b25adb2",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-09-17T17:42:00+05:30",
+    "message": "auth: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "da6bcc7ace85",
+    "service": "kyc-service",
+    "author": "vikram.t",
+    "timestamp": "2026-09-19T14:38:00+05:30",
+    "message": "kyc: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "14c6d5fefd1e",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-09-21T05:00:00+05:30",
+    "message": "payments: update internal mTLS trust bundle rotation script",
+    "files_changed": [
+      "deploy/certs/rotate.sh",
+      "internal/ledger/client.go"
+    ],
+    "config_keys_changed": [
+      "NPCI_TIMEOUT_MS"
+    ],
+    "diff_summary": "Cert rotation cron failed silently on payments-service ingress pod after namespace rename."
+  },
+  {
+    "sha": "d75b9ca5f9b1",
+    "service": "kyc-service",
+    "author": "vikram.t",
+    "timestamp": "2026-09-21T09:26:00+05:30",
+    "message": "kyc: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "c7603db9a008",
+    "service": "auth-service",
+    "author": "meera.j",
+    "timestamp": "2026-09-21T15:21:00+05:30",
+    "message": "auth: Refactor unit test fixtures for auth-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Refactor unit test fixtures for auth-service CI."
+  },
+  {
+    "sha": "0625f2e61fcc",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-09-22T11:44:00+05:30",
+    "message": "payments: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "0b7eb0f84842",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-09-22T15:31:00+05:30",
+    "message": "payments: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "770c8eedb4c8",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-09-22T16:43:00+05:30",
+    "message": "notification: Refactor unit test fixtures for notification-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Refactor unit test fixtures for notification-service CI."
+  },
+  {
+    "sha": "852e522b2699",
+    "service": "kyc-service",
+    "author": "meera.j",
+    "timestamp": "2026-09-23T18:41:00+05:30",
+    "message": "kyc: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "8709661ff153",
+    "service": "ledger-service",
+    "author": "ravi.k",
+    "timestamp": "2026-09-24T10:51:00+05:30",
+    "message": "ledger: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "0fa7a6d748b9",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-09-24T12:48:00+05:30",
+    "message": "payments: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "59af4896ed1b",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-09-24T17:09:00+05:30",
+    "message": "ledger: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "baa1b6f5aa3e",
+    "service": "kyc-service",
+    "author": "vikram.t",
+    "timestamp": "2026-09-25T10:20:00+05:30",
+    "message": "kyc: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "71e14fd0bcf5",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-09-25T14:10:00+05:30",
+    "message": "auth: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "9138d3b922ce",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-09-25T14:42:00+05:30",
+    "message": "ledger: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "9385eed89c03",
+    "service": "kyc-service",
+    "author": "vikram.t",
+    "timestamp": "2026-09-26T11:29:00+05:30",
+    "message": "kyc: set VENDOR_TIMEOUT=2000 for synchronous PAN checks",
+    "files_changed": [
+      "config/kyc.yaml"
+    ],
+    "config_keys_changed": [
+      "VENDOR_TIMEOUT"
+    ],
+    "diff_summary": "Aggressive VENDOR_TIMEOUT=2000 dropped slow NSDL responses and filled retry queue."
+  },
+  {
+    "sha": "6ddabfa9e3df",
+    "service": "auth-service",
+    "author": "priya.r",
+    "timestamp": "2026-09-27T11:03:00+05:30",
+    "message": "auth: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "50bc129f217a",
+    "service": "ledger-service",
+    "author": "divya.l",
+    "timestamp": "2026-09-27T16:40:00+05:30",
+    "message": "ledger: Refactor unit test fixtures for ledger-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Refactor unit test fixtures for ledger-service CI."
+  },
+  {
+    "sha": "95f0e8aeb075",
+    "service": "payments-service",
+    "author": "karthik.b",
+    "timestamp": "2026-09-27T18:35:00+05:30",
+    "message": "payments: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "49686b33ae2d",
+    "service": "auth-service",
+    "author": "priya.r",
+    "timestamp": "2026-09-29T12:12:00+05:30",
+    "message": "auth: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "1272b3b6a499",
+    "service": "ledger-service",
+    "author": "divya.l",
+    "timestamp": "2026-09-30T17:10:00+05:30",
+    "message": "ledger: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "28ea92c30701",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-09-30T17:33:00+05:30",
+    "message": "kyc: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "d9677e9dfe90",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-10-01T15:27:00+05:30",
+    "message": "payments: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "1d79195c5f64",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-10-02T16:15:00+05:30",
+    "message": "notification: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "45720846c362",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-10-03T09:24:00+05:30",
+    "message": "notification: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "027b3bef2182",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-10-03T10:48:00+05:30",
+    "message": "payments: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "b7113d6db793",
+    "service": "payments-service",
+    "author": "karthik.b",
+    "timestamp": "2026-10-04T10:36:00+05:30",
+    "message": "payments: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "d9053aa5cf23",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-10-05T10:06:00+05:30",
+    "message": "payments: Refactor unit test fixtures for payments-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Refactor unit test fixtures for payments-service CI."
+  },
+  {
+    "sha": "23371b49120b",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-10-06T18:34:00+05:30",
+    "message": "payments: Add Prometheus histogram labels for payments-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Add Prometheus histogram labels for payments-service latency."
+  },
+  {
+    "sha": "d16bbc3ac0da",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-10-10T10:22:00+05:30",
+    "message": "notification: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "eef74feca657",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-10-10T18:06:00+05:30",
+    "message": "auth: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "8f2e4e1d3536",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-10-11T12:05:00+05:30",
+    "message": "notification: Refactor unit test fixtures for notification-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Refactor unit test fixtures for notification-service CI."
+  },
+  {
+    "sha": "006266b2c95a",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-10-11T13:51:00+05:30",
+    "message": "auth: Add Prometheus histogram labels for auth-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Add Prometheus histogram labels for auth-service latency."
+  },
+  {
+    "sha": "7c651c6cb76f",
+    "service": "kyc-service",
+    "author": "meera.j",
+    "timestamp": "2026-10-12T14:59:00+05:30",
+    "message": "kyc: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "9d829e6351ed",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-10-13T13:02:00+05:30",
+    "message": "kyc: Refactor unit test fixtures for kyc-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Refactor unit test fixtures for kyc-service CI."
+  },
+  {
+    "sha": "cf85af66eef7",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-10-13T17:32:00+05:30",
+    "message": "notification: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "dd98945a6039",
+    "service": "ledger-service",
+    "author": "divya.l",
+    "timestamp": "2026-10-14T09:38:00+05:30",
+    "message": "ledger: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "5d82ce312c71",
+    "service": "auth-service",
+    "author": "meera.j",
+    "timestamp": "2026-10-14T15:10:00+05:30",
+    "message": "auth: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "2f691a2b9749",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-10-16T12:32:00+05:30",
+    "message": "payments: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "a3e7f7ca56aa",
+    "service": "ledger-service",
+    "author": "ravi.k",
+    "timestamp": "2026-10-16T16:08:00+05:30",
+    "message": "ledger: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "d7bb1c3d0b15",
+    "service": "auth-service",
+    "author": "priya.r",
+    "timestamp": "2026-10-17T11:46:00+05:30",
+    "message": "auth: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "9569298d37fa",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-10-17T16:26:00+05:30",
+    "message": "auth: Add Prometheus histogram labels for auth-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Add Prometheus histogram labels for auth-service latency."
+  },
+  {
+    "sha": "796794427676",
+    "service": "auth-service",
+    "author": "meera.j",
+    "timestamp": "2026-10-18T18:57:00+05:30",
+    "message": "auth: Refactor unit test fixtures for auth-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Refactor unit test fixtures for auth-service CI."
+  },
+  {
+    "sha": "54b8c401449e",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-10-19T11:59:00+05:30",
+    "message": "ledger: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "27dca4d008c4",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-10-19T16:57:00+05:30",
+    "message": "kyc: Refactor unit test fixtures for kyc-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Refactor unit test fixtures for kyc-service CI."
+  },
+  {
+    "sha": "e23c61130600",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-10-20T09:43:00+05:30",
+    "message": "kyc: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "03a9da5d9104",
+    "service": "ledger-service",
+    "author": "ravi.k",
+    "timestamp": "2026-10-20T10:10:00+05:30",
+    "message": "ledger: Add Prometheus histogram labels for ledger-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Add Prometheus histogram labels for ledger-service latency."
+  },
+  {
+    "sha": "a7c099403eb3",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-10-20T13:44:00+05:30",
+    "message": "payments: Refactor unit test fixtures for payments-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Refactor unit test fixtures for payments-service CI."
+  },
+  {
+    "sha": "64393d16e2ce",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-10-20T15:05:00+05:30",
+    "message": "notification: Refactor unit test fixtures for notification-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Refactor unit test fixtures for notification-service CI."
+  },
+  {
+    "sha": "376ddcc17c79",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-10-20T18:44:00+05:30",
+    "message": "payments: bump DB_POOL_MAX 80->150 for Diwali festive traffic",
+    "files_changed": [
+      "config/payments.yaml",
+      "deploy/helm/values-prod.yaml"
+    ],
+    "config_keys_changed": [
+      "DB_POOL_MAX"
+    ],
+    "diff_summary": "DB_POOL_MAX increased from 80 to 150 without matching PgBouncer max_client_conn and Postgres superuser slot headroom, exhausting DB connections across 4 pods."
+  },
+  {
+    "sha": "1fe420c12aa8",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-10-21T14:07:00+05:30",
+    "message": "payments: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "922eb2cb2f09",
+    "service": "kyc-service",
+    "author": "meera.j",
+    "timestamp": "2026-10-22T14:42:00+05:30",
+    "message": "kyc: Add Prometheus histogram labels for kyc-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Add Prometheus histogram labels for kyc-service latency."
+  },
+  {
+    "sha": "c813a5bc01cb",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-10-22T15:41:00+05:30",
+    "message": "payments: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "66dba4a7847c",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-10-22T18:39:00+05:30",
+    "message": "ledger: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "97180be705fc",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-10-23T09:58:00+05:30",
+    "message": "notification: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "49f4edb16bbc",
+    "service": "ledger-service",
+    "author": "ravi.k",
+    "timestamp": "2026-10-23T13:05:00+05:30",
+    "message": "ledger: Refactor unit test fixtures for ledger-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Refactor unit test fixtures for ledger-service CI."
+  },
+  {
+    "sha": "da99f1817f6b",
+    "service": "payments-service",
+    "author": "sneha.p",
+    "timestamp": "2026-10-23T18:17:00+05:30",
+    "message": "payments: shorten idempotency key prefix on Friday hotfix",
+    "files_changed": [
+      "internal/idempotency/store.go"
+    ],
+    "config_keys_changed": [
+      "RETRY_BACKOFF_MS"
+    ],
+    "diff_summary": "Friday 18:50 deploy invalidated existing VPA cache keys simultaneously under peak load."
+  },
+  {
+    "sha": "6b54ab0c9899",
+    "service": "kyc-service",
+    "author": "meera.j",
+    "timestamp": "2026-10-24T13:28:00+05:30",
+    "message": "kyc: Add Prometheus histogram labels for kyc-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Add Prometheus histogram labels for kyc-service latency."
+  },
+  {
+    "sha": "b11470f8408a",
+    "service": "payments-service",
+    "author": "karthik.b",
+    "timestamp": "2026-10-25T12:20:00+05:30",
+    "message": "payments: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "a2dbf4e00b9c",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-10-26T15:36:00+05:30",
+    "message": "payments: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "c43a8beebf69",
+    "service": "ledger-service",
+    "author": "divya.l",
+    "timestamp": "2026-10-26T18:01:00+05:30",
+    "message": "ledger: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "8c032213c0fe",
+    "service": "kyc-service",
+    "author": "vikram.t",
+    "timestamp": "2026-10-27T18:02:00+05:30",
+    "message": "kyc: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "2c301f4f711a",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-10-28T09:54:00+05:30",
+    "message": "auth: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "3602053420eb",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-10-28T14:08:00+05:30",
+    "message": "ledger: increase BATCH_SIZE 500->2000 for refund settlement",
+    "files_changed": [
+      "src/main/java/com/paykaro/ledger/RefundProcessor.java"
+    ],
+    "config_keys_changed": [
+      "BATCH_SIZE"
+    ],
+    "diff_summary": "Oversized batch exceeded statement_timeout and leaked connection in catch block."
+  },
+  {
+    "sha": "d64a92afd8f8",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-10-28T15:40:00+05:30",
+    "message": "notification: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "4db8c999befc",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-10-29T11:56:00+05:30",
+    "message": "kyc: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "d45cd1b2c464",
+    "service": "payments-service",
+    "author": "sneha.p",
+    "timestamp": "2026-10-29T12:52:00+05:30",
+    "message": "payments: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "04eac8f2ae25",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-10-29T15:33:00+05:30",
+    "message": "ledger: Add Prometheus histogram labels for ledger-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Add Prometheus histogram labels for ledger-service latency."
+  },
+  {
+    "sha": "abefc8eba558",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-10-30T09:22:00+05:30",
+    "message": "notification: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "ce7c93424d66",
+    "service": "auth-service",
+    "author": "priya.r",
+    "timestamp": "2026-10-30T11:08:00+05:30",
+    "message": "auth: lower REDIS_MAXCONN 200->40 during pool refactor",
+    "files_changed": [
+      "config/auth.env"
+    ],
+    "config_keys_changed": [
+      "REDIS_MAXCONN"
+    ],
+    "diff_summary": "Too few Redis connections starved concurrent JWT verification workers."
+  },
+  {
+    "sha": "82b9cf1dfa6e",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-10-30T13:20:00+05:30",
+    "message": "auth: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "3085e19a4516",
+    "service": "kyc-service",
+    "author": "meera.j",
+    "timestamp": "2026-10-31T14:48:00+05:30",
+    "message": "kyc: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "2bfe067a947d",
+    "service": "auth-service",
+    "author": "meera.j",
+    "timestamp": "2026-10-31T18:14:00+05:30",
+    "message": "auth: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "9e5a5c90956b",
+    "service": "auth-service",
+    "author": "priya.r",
+    "timestamp": "2026-11-01T17:47:00+05:30",
+    "message": "auth: Refactor unit test fixtures for auth-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Refactor unit test fixtures for auth-service CI."
+  },
+  {
+    "sha": "3703b17262cc",
+    "service": "payments-service",
+    "author": "karthik.b",
+    "timestamp": "2026-11-02T11:34:00+05:30",
+    "message": "payments: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "c0d4d4e3fd6a",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-11-03T14:14:00+05:30",
+    "message": "notification: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "f0c912394ca9",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-11-03T17:07:00+05:30",
+    "message": "notification: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "66c0f0b913a7",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-11-03T18:47:00+05:30",
+    "message": "notification: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "153e76f6c5a8",
+    "service": "kyc-service",
+    "author": "meera.j",
+    "timestamp": "2026-11-04T11:23:00+05:30",
+    "message": "kyc: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "c52f92280948",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-11-04T12:41:00+05:30",
+    "message": "payments: Add Prometheus histogram labels for payments-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Add Prometheus histogram labels for payments-service latency."
+  },
+  {
+    "sha": "73d3da975568",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-11-04T13:48:00+05:30",
+    "message": "ledger: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "e9ae57d9a8cf",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-11-04T14:42:00+05:30",
+    "message": "notif: raise KAFKA_CONSUMER_CONCURRENCY 8->32 for festive OTP burst",
+    "files_changed": [
+      "config/notifications.json",
+      "src/consumers/otpConsumer.ts"
+    ],
+    "config_keys_changed": [
+      "KAFKA_CONSUMER_CONCURRENCY"
+    ],
+    "diff_summary": "Raising KAFKA_CONSUMER_CONCURRENCY from 8 to 32 exceeded the 16 topic partitions, triggering continuous group rebalances before offset commit and re-delivering SMS batches."
+  },
+  {
+    "sha": "55e743d28726",
+    "service": "ledger-service",
+    "author": "ravi.k",
+    "timestamp": "2026-11-04T15:39:00+05:30",
+    "message": "ledger: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "451f8c28a237",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-11-06T17:59:00+05:30",
+    "message": "payments: encode VPA query params in intent URL builder",
+    "files_changed": [
+      "internal/upi/intent.go"
+    ],
+    "config_keys_changed": [
+      "NPCI_TIMEOUT_MS"
+    ],
+    "diff_summary": "Double URL-encoding of '@' in merchant VPA broke iOS PSP intent parsing on Friday evening push."
+  },
+  {
+    "sha": "37cab117e849",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-11-07T15:41:00+05:30",
+    "message": "notification: Add Prometheus histogram labels for notification-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add Prometheus histogram labels for notification-service latency."
+  },
+  {
+    "sha": "3b146e437f40",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-11-07T16:40:00+05:30",
+    "message": "kyc: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "fe6f5e853ff7",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-11-08T10:57:00+05:30",
+    "message": "notification: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "804100f9b74a",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-11-08T12:17:00+05:30",
+    "message": "kyc: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "462830134c7d",
+    "service": "payments-service",
+    "author": "sneha.p",
+    "timestamp": "2026-11-09T13:14:00+05:30",
+    "message": "payments: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "8972443a04e2",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-11-09T16:09:00+05:30",
+    "message": "notif: change SMS_PROVIDER retry policy and batch flush",
+    "files_changed": [
+      "src/consumers/pushConsumer.ts"
+    ],
+    "config_keys_changed": [
+      "SMS_PROVIDER"
+    ],
+    "diff_summary": "Synchronous Firebase HTTP calls blocked Kafka consumer event loop."
+  },
+  {
+    "sha": "7a775351a2ce",
+    "service": "auth-service",
+    "author": "karthik.b",
+    "timestamp": "2026-11-09T18:12:00+05:30",
+    "message": "auth: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "0086d16dae50",
+    "service": "ledger-service",
+    "author": "divya.l",
+    "timestamp": "2026-11-10T13:32:00+05:30",
+    "message": "ledger: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "fd3affc1c333",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-11-10T15:53:00+05:30",
+    "message": "payments: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "ba4e01b73255",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-11-11T13:10:00+05:30",
+    "message": "notification: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "5182f19f859a",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-11-11T14:06:00+05:30",
+    "message": "notification: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "11a7463343f0",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-11-11T15:44:00+05:30",
+    "message": "notification: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "7dbff1997629",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-11-11T17:38:00+05:30",
+    "message": "payments: Refactor unit test fixtures for payments-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Refactor unit test fixtures for payments-service CI."
+  },
+  {
+    "sha": "837d941e39ca",
+    "service": "auth-service",
+    "author": "priya.r",
+    "timestamp": "2026-11-12T10:29:00+05:30",
+    "message": "auth: tighten JWT_TTL from 24h to 1h for compliance audit",
+    "files_changed": [
+      "config/auth.env",
+      "app/tokens.py"
+    ],
+    "config_keys_changed": [
+      "JWT_TTL"
+    ],
+    "diff_summary": "JWT_TTL was shortened from 86400s (24h) to 3600s (1h) without deploying silent refresh token rotation in mobile clients, invalidating sessions mid-checkout."
+  },
+  {
+    "sha": "20a37a263314",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-11-12T14:07:00+05:30",
+    "message": "kyc: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "9358d2dea8c4",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-11-13T12:18:00+05:30",
+    "message": "notification: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "3c442a64a392",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-11-14T10:49:00+05:30",
+    "message": "notification: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "2d8d1edcce7c",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-11-14T17:53:00+05:30",
+    "message": "payments: Add Prometheus histogram labels for payments-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Add Prometheus histogram labels for payments-service latency."
+  },
+  {
+    "sha": "b945d91f9470",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-11-15T11:04:00+05:30",
+    "message": "ledger: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "594edf53d13f",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-11-15T15:08:00+05:30",
+    "message": "notification: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "bbaae5878a4e",
+    "service": "notification-service",
+    "author": "farhan.m",
+    "timestamp": "2026-11-15T16:25:00+05:30",
+    "message": "notification: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "cefb48dc9a67",
+    "service": "kyc-service",
+    "author": "vikram.t",
+    "timestamp": "2026-11-16T17:19:00+05:30",
+    "message": "kyc: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "220ba4b67839",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-11-17T10:46:00+05:30",
+    "message": "notification: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "a8afbb46e597",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-11-17T10:56:00+05:30",
+    "message": "kyc: Refactor unit test fixtures for kyc-service CI",
+    "files_changed": [
+      "tests/test_smoke.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Refactor unit test fixtures for kyc-service CI."
+  },
+  {
+    "sha": "7a721d8397d4",
+    "service": "auth-service",
+    "author": "priya.r",
+    "timestamp": "2026-11-17T12:41:00+05:30",
+    "message": "auth: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "f6c8110abb57",
+    "service": "payments-service",
+    "author": "arjun.n",
+    "timestamp": "2026-11-17T13:19:00+05:30",
+    "message": "payments: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "058b6d33d65a",
+    "service": "payments-service",
+    "author": "ravi.k",
+    "timestamp": "2026-11-17T14:56:00+05:30",
+    "message": "payments: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in payments-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "2df630687f0a",
+    "service": "ledger-service",
+    "author": "divya.l",
+    "timestamp": "2026-11-18T16:06:00+05:30",
+    "message": "ledger: switch fee calculation to HALF_EVEN rounding",
+    "files_changed": [
+      "src/main/java/com/paykaro/ledger/FeeCalculator.java"
+    ],
+    "config_keys_changed": [
+      "ISOLATION_LEVEL"
+    ],
+    "diff_summary": "HALF_EVEN caused 1-paise discrepancy between gross debit and fee+net credit."
+  },
+  {
+    "sha": "f09f2549ad45",
+    "service": "kyc-service",
+    "author": "meera.j",
+    "timestamp": "2026-11-19T12:23:00+05:30",
+    "message": "kyc: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "b738ae655ad9",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-11-19T14:28:00+05:30",
+    "message": "notification: Optimize SQL query index hint on read replica",
+    "files_changed": [
+      "internal/repo/queries.sql"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Optimize SQL query index hint on read replica."
+  },
+  {
+    "sha": "9ecb85c39de0",
+    "service": "kyc-service",
+    "author": "vikram.t",
+    "timestamp": "2026-11-20T12:25:00+05:30",
+    "message": "kyc: Add Prometheus histogram labels for kyc-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Add Prometheus histogram labels for kyc-service latency."
+  },
+  {
+    "sha": "d37b5501dcb9",
+    "service": "ledger-service",
+    "author": "divya.l",
+    "timestamp": "2026-11-20T15:54:00+05:30",
+    "message": "ledger: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "8dd3f859c628",
+    "service": "payments-service",
+    "author": "karthik.b",
+    "timestamp": "2026-11-20T17:29:00+05:30",
+    "message": "payments: refactor webhook signature header middleware",
+    "files_changed": [
+      "internal/webhook/signer.go"
+    ],
+    "config_keys_changed": [
+      "RETRY_BACKOFF_MS"
+    ],
+    "diff_summary": "Friday evening deploy stripped X-PayKaro-Signature header case-sensitively."
+  },
+  {
+    "sha": "9cb962a39822",
+    "service": "ledger-service",
+    "author": "ananya.s",
+    "timestamp": "2026-11-21T18:28:00+05:30",
+    "message": "ledger: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "da88f754da1e",
+    "service": "auth-service",
+    "author": "priya.r",
+    "timestamp": "2026-11-23T12:59:00+05:30",
+    "message": "auth: Update structured JSON error logging format",
+    "files_changed": [
+      "app/logging.py"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Update structured JSON error logging format."
+  },
+  {
+    "sha": "84b7bbc712ec",
+    "service": "auth-service",
+    "author": "priya.r",
+    "timestamp": "2026-11-24T09:16:00+05:30",
+    "message": "auth: rotate RS256 signing key kid=2026-11",
+    "files_changed": [
+      "config/auth.env",
+      "app/jwks.py"
+    ],
+    "config_keys_changed": [
+      "JWT_TTL"
+    ],
+    "diff_summary": "New key began signing before old pods refreshed JWKS cache."
+  },
+  {
+    "sha": "4424492b5a80",
+    "service": "kyc-service",
+    "author": "divya.l",
+    "timestamp": "2026-11-24T14:05:00+05:30",
+    "message": "kyc: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "11f5d5d350f5",
+    "service": "auth-service",
+    "author": "priya.r",
+    "timestamp": "2026-11-24T16:22:00+05:30",
+    "message": "auth: Bump dependency patch versions and lockfile",
+    "files_changed": [
+      "package-lock.json"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in auth-service: Bump dependency patch versions and lockfile."
+  },
+  {
+    "sha": "22a981d0ec6c",
+    "service": "ledger-service",
+    "author": "ravi.k",
+    "timestamp": "2026-11-26T13:54:00+05:30",
+    "message": "ledger: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "827f0ef2fc45",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-11-27T13:01:00+05:30",
+    "message": "notification: Improve circuit-breaker observability tags",
+    "files_changed": [
+      "internal/resilience/cb.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Improve circuit-breaker observability tags."
+  },
+  {
+    "sha": "fe1a9b8b29dc",
+    "service": "ledger-service",
+    "author": "divya.l",
+    "timestamp": "2026-11-27T17:05:00+05:30",
+    "message": "ledger: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in ledger-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "19896f21f338",
+    "service": "notification-service",
+    "author": "arjun.n",
+    "timestamp": "2026-11-28T15:24:00+05:30",
+    "message": "notification: Add healthcheck readiness probe timeout",
+    "files_changed": [
+      "deploy/helm/values.yaml"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in notification-service: Add healthcheck readiness probe timeout."
+  },
+  {
+    "sha": "aab6e546d621",
+    "service": "kyc-service",
+    "author": "vikram.t",
+    "timestamp": "2026-11-30T17:54:00+05:30",
+    "message": "kyc: Add Prometheus histogram labels for kyc-service latency",
+    "files_changed": [
+      "metrics/prom.go"
+    ],
+    "config_keys_changed": [],
+    "diff_summary": "Routine maintenance commit in kyc-service: Add Prometheus histogram labels for kyc-service latency."
+  }
+]

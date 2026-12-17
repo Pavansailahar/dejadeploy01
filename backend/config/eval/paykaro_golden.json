@@ -1,0 +1,67 @@
+{
+  "org": "paykaro",
+  "description": "Offline golden benchmark for retrieval, warning precision/recall, risky-window detection, and feedback safeguards on the bundled demo PRs.",
+  "cases": [
+    {
+      "id": "pr_412_db_pool_friday",
+      "pr_number": 412,
+      "day_of_week": "Friday",
+      "hour": 18,
+      "expected_incidents": ["INC-1912", "INC-1987", "INC-2041"],
+      "expected_warning": true,
+      "expect_high_risk": true
+    },
+    {
+      "id": "pr_413_kafka_concurrency",
+      "pr_number": 413,
+      "day_of_week": "Thursday",
+      "hour": 14,
+      "expected_incidents": ["INC-2021", "INC-2077"],
+      "expected_warning": true,
+      "expect_high_risk": true
+    },
+    {
+      "id": "pr_414_docs_only",
+      "pr_number": 414,
+      "day_of_week": "Wednesday",
+      "hour": 11,
+      "expected_incidents": [],
+      "expected_warning": false,
+      "expect_high_risk": false
+    },
+    {
+      "id": "pr_415_kyc_no_feedback",
+      "pr_number": 415,
+      "day_of_week": "Thursday",
+      "hour": 16,
+      "expected_incidents": ["INC-1994"],
+      "expected_warning": true,
+      "expect_high_risk": true
+    },
+    {
+      "id": "pr_415_kyc_suppressed_with_safeguard",
+      "pr_number": 415,
+      "day_of_week": "Thursday",
+      "hour": 16,
+      "expected_incidents": ["INC-1994"],
+      "expected_warning": true,
+      "expected_active_warning": false,
+      "feedback": true,
+      "expect_suppressed": true,
+      "expect_high_risk": false
+    },
+    {
+      "id": "pr_415_kyc_feedback_without_safeguard",
+      "pr_number": 415,
+      "day_of_week": "Thursday",
+      "hour": 16,
+      "diff_override": "diff --git a/kyc/upload.py b/kyc/upload.py\n--- a/kyc/upload.py\n+++ b/kyc/upload.py\n@@ -1 +1 @@\n-MAX_UPLOAD_MB = 10\n+MAX_UPLOAD_MB = 20\n",
+      "expected_incidents": ["INC-1994"],
+      "expected_warning": true,
+      "expected_active_warning": true,
+      "feedback": true,
+      "expect_suppressed": false,
+      "expect_high_risk": true
+    }
+  ]
+}
